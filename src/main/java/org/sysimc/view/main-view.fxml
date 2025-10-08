@@ -16,121 +16,125 @@
 <?import javafx.scene.layout.VBox?>
 <?import javafx.scene.text.Font?>
 
-
-<VBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="499.0" prefWidth="698.0" xmlns="http://javafx.com/javafx/24.0.1" xmlns:fx="http://javafx.com/fxml/1">
-   <children>
-      <MenuBar>
-        <menus>
-          <Menu mnemonicParsing="false" text="Pessoas">
-            <items>
-              <MenuItem mnemonicParsing="false" text="Cadastrar Pessoa" />
-            </items>
-          </Menu>
-          <Menu mnemonicParsing="false" text="Help">
-            <items>
-              <MenuItem mnemonicParsing="false" text="About" />
-            </items>
-          </Menu>
-        </menus>
-      </MenuBar>
-      <HBox prefHeight="271.0" prefWidth="698.0">
-         <children>
-            <VBox prefHeight="271.0" prefWidth="412.0">
-               <children>
-                  <GridPane prefHeight="151.0" prefWidth="278.0">
-                    <columnConstraints>
-                      <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
-                    </columnConstraints>
-                    <rowConstraints>
-                      <RowConstraints maxHeight="44.19999809265137" minHeight="5.799999904632568" prefHeight="21.800006103515624" vgrow="SOMETIMES" />
-                      <RowConstraints maxHeight="66.60000009536743" minHeight="10.0" prefHeight="24.0" vgrow="SOMETIMES" />
-                      <RowConstraints maxHeight="27.99997558593749" minHeight="5.199981689453125" prefHeight="11.5999755859375" vgrow="SOMETIMES" />
-                        <RowConstraints maxHeight="27.99997558593749" minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
-                        <RowConstraints maxHeight="34.0" minHeight="10.0" prefHeight="34.0" vgrow="SOMETIMES" />
-                        <RowConstraints maxHeight="27.99997558593749" minHeight="10.0" prefHeight="18.0" vgrow="SOMETIMES" />
-                    </rowConstraints>
-                     <children>
-                        <Label prefHeight="21.0" prefWidth="50.0" text="Nome:" />
-                        <Label text="Altura:" GridPane.rowIndex="2" />
-                        <Label text="Peso:" GridPane.rowIndex="4" />
-                        <TextField prefHeight="19.0" prefWidth="278.0" promptText="Digite seu nome" GridPane.rowIndex="1">
-                           <font>
-                              <Font size="14.0" />
-                           </font>
-                        </TextField>
-                        <TextField promptText="Digite sua altura" GridPane.rowIndex="3">
-                           <GridPane.margin>
-                              <Insets top="12.0" />
-                           </GridPane.margin>
-                           <font>
-                              <Font size="14.0" />
-                           </font>
-                        </TextField>
-                        <TextField promptText="Digite seu peso" GridPane.rowIndex="5">
-                           <GridPane.margin>
-                              <Insets />
-                           </GridPane.margin>
-                           <font>
-                              <Font size="14.0" />
-                           </font>
-                        </TextField>
-                     </children>
-                     <VBox.margin>
-                        <Insets left="22.0" right="22.0" top="22.0" />
-                     </VBox.margin>
-                  </GridPane>
-                  <HBox alignment="CENTER" prefHeight="100.0" prefWidth="362.0">
-                     <children>
-                        <Button mnemonicParsing="false" prefHeight="32.0" prefWidth="120.0" text="Calcular IMC">
-                           <font>
-                              <Font size="13.0" />
-                           </font>
-                        </Button>
-                        <Button mnemonicParsing="false" prefHeight="32.0" prefWidth="120.0" text="Salvar">
-                           <font>
-                              <Font size="13.0" />
-                           </font>
-                           <HBox.margin>
-                              <Insets left="10.0" right="10.0" />
-                           </HBox.margin>
-                        </Button>
-                        <Button mnemonicParsing="false" prefHeight="32.0" prefWidth="118.0" text="Carregar dados">
-                           <font>
-                              <Font size="13.0" />
-                           </font>
-                        </Button>
-                     </children>
-                  </HBox>
-               </children>
-            </VBox>
-            <VBox alignment="CENTER" prefHeight="271.0" prefWidth="310.0">
-               <children>
-                  <Label text="Calculo IMC">
-                     <font>
-                        <Font name="System Bold" size="24.0" />
-                     </font>
-                  </Label>
-                  <Label text="00.00">
-                     <VBox.margin>
-                        <Insets bottom="20.0" top="20.0" />
-                     </VBox.margin>
-                     <font>
-                        <Font size="96.0" />
-                     </font>
-                  </Label>
-                  <Label />
-               </children>
-            </VBox>
-         </children>
-      </HBox>
-      <TableView prefHeight="200.0" prefWidth="200.0">
-        <columns>
-          <TableColumn prefWidth="75.0" text="ID" />
-          <TableColumn prefWidth="330.40006256103516" text="Nome" />
-            <TableColumn prefWidth="93.5999755859375" text="Altura" />
-            <TableColumn prefWidth="102.39993286132812" text="Peso" />
-            <TableColumn prefWidth="96.79998779296875" text="IMC" />
-        </columns>
-      </TableView>
-   </children>
+<VBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="484.0" prefWidth="730.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.sysimc.controller.MainController">
+    <children>
+        <MenuBar>
+            <menus>
+                <Menu mnemonicParsing="false" text="Pessoas">
+                    <items>
+                        <MenuItem mnemonicParsing="false" text="Cadastrar Pessoas" />
+                    </items>
+                </Menu>
+                <Menu mnemonicParsing="false" text="Edit">
+                    <items>
+                        <MenuItem mnemonicParsing="false" text="Delete" />
+                    </items>
+                </Menu>
+                <Menu mnemonicParsing="false" text="Help">
+                    <items>
+                        <MenuItem mnemonicParsing="false" text="About" />
+                    </items>
+                </Menu>
+            </menus>
+        </MenuBar>
+        <HBox prefHeight="246.0" prefWidth="730.0">
+            <children>
+                <VBox prefHeight="246.0" prefWidth="500.0">
+                    <children>
+                        <GridPane prefHeight="156.0" prefWidth="362.0">
+                            <columnConstraints>
+                                <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+                            </columnConstraints>
+                            <rowConstraints>
+                                <RowConstraints minHeight="10.0" prefHeight="32.0" vgrow="SOMETIMES" />
+                                <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                                <RowConstraints minHeight="10.0" prefHeight="32.0" vgrow="SOMETIMES" />
+                                <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                                <RowConstraints minHeight="10.0" prefHeight="32.0" vgrow="SOMETIMES" />
+                                <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                            </rowConstraints>
+                            <children>
+                                <Label text="Nome:" />
+                                <Label text="Altura:" GridPane.rowIndex="2" />
+                                <Label text="Peso:" GridPane.rowIndex="4" />
+                                <TextField fx:id="txtNome" promptText="Digite o seu nome" GridPane.rowIndex="1">
+                                    <font>
+                                        <Font size="14.0" />
+                                    </font>
+                                </TextField>
+                                <TextField fx:id="txtAltura" promptText="Digite a sua altura" GridPane.rowIndex="3">
+                                    <font>
+                                        <Font size="14.0" />
+                                    </font>
+                                </TextField>
+                                <TextField fx:id="txtPeso" promptText="Digite o seu peso" GridPane.rowIndex="5">
+                                    <font>
+                                        <Font size="14.0" />
+                                    </font>
+                                </TextField>
+                            </children>
+                            <VBox.margin>
+                                <Insets left="22.0" right="22.0" top="22.0" />
+                            </VBox.margin>
+                        </GridPane>
+                        <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+                            <children>
+                                <Button mnemonicParsing="false" onAction="#onCalcularIMCClick" prefHeight="32.0" prefWidth="120.0" style="-fx-background-color: #0066ff;" text="Calcular IMC" textFill="WHITE">
+                                    <HBox.margin>
+                                        <Insets />
+                                    </HBox.margin>
+                                    <font>
+                                        <Font name="Calibri" size="13.0" />
+                                    </font>
+                                </Button>
+                                <Button mnemonicParsing="false" onAction="#onSalvarClick" prefHeight="32.0" prefWidth="120.0" style="-fx-background-color: #0066ff;" text="Salvar" textFill="WHITE">
+                                    <HBox.margin>
+                                        <Insets left="10.0" right="10.0" />
+                                    </HBox.margin>
+                                    <font>
+                                        <Font name="Calibri" size="13.0" />
+                                    </font>
+                                </Button>
+                                <Button mnemonicParsing="false" onAction="#onCarregarDadosClick" prefHeight="32.0" prefWidth="120.0" style="-fx-background-color: #0066ff;" text="Carregar Dados" textFill="WHITE">
+                                    <HBox.margin>
+                                        <Insets />
+                                    </HBox.margin>
+                                    <font>
+                                        <Font size="13.0" />
+                                    </font>
+                                </Button>
+                            </children>
+                        </HBox>
+                    </children>
+                </VBox>
+                <VBox alignment="CENTER" prefHeight="246.0" prefWidth="386.0">
+                    <children>
+                        <Label text="Calculo IMC">
+                            <font>
+                                <Font name="System Bold" size="24.0" />
+                            </font>
+                        </Label>
+                        <Label fx:id="lblIMC" text="00.00">
+                            <VBox.margin>
+                                <Insets bottom="20.0" top="20.0" />
+                            </VBox.margin>
+                            <font>
+                                <Font size="96.0" />
+                            </font>
+                        </Label>
+                        <Label fx:id="lblClassificacao" />
+                    </children>
+                </VBox>
+            </children>
+        </HBox>
+        <TableView fx:id="tableView" prefHeight="229.0" prefWidth="730.0">
+            <columns>
+                <TableColumn fx:id="colId" prefWidth="75.0" text="ID" />
+                <TableColumn fx:id="colNome" prefWidth="307.19998931884766" text="NOME" />
+                <TableColumn fx:id="colAltura" prefWidth="120.00006103515625" text="Altura" />
+                <TableColumn fx:id="colPeso" prefWidth="100.79995727539062" text="Peso" />
+                <TableColumn fx:id="colIMC" prefWidth="119.199951171875" text="IMC" />
+            </columns>
+        </TableView>
+    </children>
 </VBox>
