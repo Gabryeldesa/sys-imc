@@ -60,14 +60,14 @@
                 <version>0.0.8</version>
                 <configuration>
                     <!-- CORREÇÃO: A mainClass SEMPRE deve ser especificada aqui, fora do <executions> para o javafx:run -->
-                    <mainClass>org.sysimc.HelloApplication</mainClass>
+                    <mainClass>org.sysimc.Main</mainClass>
                 </configuration>
                 <executions>
                     <execution>
                         <id>default-cli</id>
                         <configuration>
                             <!-- Especifique a mainClass corretamente aqui também -->
-                            <mainClass>org.sysimc.HelloApplication</mainClass>
+                            <mainClass>org.sysimc.Main</mainClass>
                             <!-- ... outras configurações ... -->
                         </configuration>
                     </execution>
