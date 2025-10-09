@@ -16,7 +16,7 @@ public class Main extends Application {
         FXMLLoader fxmlLoader = new FXMLLoader();
         Parent root = fxmlLoader.load(new FileInputStream(PathFXML.pathBase() + "\\main-view.fxml"));
         Scene scene = new Scene(root, 800, 600);
-        stage.setTitle("Hello!");
+        stage.setTitle("Calculadora IMC!");
         stage.setScene(scene);
         stage.show();
     }

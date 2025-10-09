@@ -11,6 +11,7 @@ import javafx.scene.control.cell.PropertyValueFactory;
 import javafx.collections.FXCollections;
 import javafx.collections.ObservableList;
 import javafx.event.ActionEvent;
+
 import java.net.URL;
 import java.util.ResourceBundle;
 
@@ -50,8 +51,6 @@ public class MainController implements Initializable {
     private ObservableList<Pessoa> listaPessoas = FXCollections.observableArrayList();
 
 
-
-
     @Override
     public void initialize(URL url, ResourceBundle resourceBundle) {
 
@@ -65,7 +64,6 @@ public class MainController implements Initializable {
 
         tableView.setItems(listaPessoas);
     }
-
 
 
     @FXML

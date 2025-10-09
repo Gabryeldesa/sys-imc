@@ -1,4 +1,4 @@
-package org.sysimc.Model;
+package org.sysimc.model;
 
 
 public class Pessoa {
@@ -27,9 +27,8 @@ public class Pessoa {
     public String getClassificacao() {
         double imc = this.imc;
         if (imc < 18.5) {
-            return "Abaixo do Peso: IMC < 18.5";
+            return "Abaixo do Peso: ";
         } else if (imc < 25) {
-            // Faixa: 18.5 <= IMC < 25
             return "Peso Normal:";
         } else if (imc < 30) {
             return "Sobrepeso:";
